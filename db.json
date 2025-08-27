@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "phone": "+91-9876543210",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "password456",
+      "phone": "+91-9876543211",
+      "createdAt": "2024-01-02T00:00:00Z"
+    },
+    {
+      "name": "Vighnesh Shukla",
+      "email": "vighneshshukla00@gmail.com",
+      "password": "Powayan@123",
+      "phone": "+91-7518925362",
+      "createdAt": "2025-08-27T14:33:15.549Z",
+      "id": 3
+    }
+  ],
+  "donations": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "money",
+      "amount": 5000,
+      "description": "Monthly donation for medical equipment",
+      "isAnonymous": false,
+      "createdAt": "2024-01-15T10:30:00Z",
+      "metadata": {}
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "type": "blood",
+      "amount": 1,
+      "description": "Blood donation for emergency patients",
+      "isAnonymous": false,
+      "createdAt": "2024-01-20T14:15:00Z",
+      "metadata": {
+        "bloodType": "O+"
+      }
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "type": "clothes",
+      "amount": 50,
+      "description": "Winter clothes for children",
+      "isAnonymous": false,
+      "createdAt": "2024-01-25T09:45:00Z",
+      "metadata": {
+        "clothingCategory": "winter",
+        "condition": "new"
+      }
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "type": "medicines",
+      "amount": 100,
+      "description": "Basic medicines for rural clinic",
+      "isAnonymous": true,
+      "createdAt": "2024-02-01T16:20:00Z",
+      "metadata": {
+        "medicineType": "tablets",
+        "expiryDate": "2025-12-31"
+      }
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "type": "food",
+      "amount": 25,
+      "description": "Rice and grains for families",
+      "isAnonymous": false,
+      "createdAt": "2024-02-05T11:00:00Z",
+      "metadata": {
+        "foodType": "grains",
+        "quantity": "25 kg"
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "title": "Medical Equipment Saves Lives",
+      "description": "Thanks to generous donations, we were able to purchase vital medical equipment for the rural clinic in Maharashtra. This equipment has already helped save over 200 lives in the past 6 months.",
+      "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2024-01-30T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Blood Donation Drive Success",
+      "description": "Our recent blood donation drive collected 500 units of blood, helping emergency patients across 5 rural hospitals. The community response was overwhelming and heartwarming.",
+      "image": "https://images.unsplash.com/photo-1615461066841-6116e61058f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2024-02-10T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Winter Relief Program",
+      "description": "With donated clothes and blankets, we provided warmth to over 1000 families during the harsh winter months. Every piece of clothing made a difference in someone's life.",
+      "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2024-02-15T00:00:00Z"
+    }
+  ],
+  "stats": {
+    "totalDonations": 125000,
+    "donorsCount": 1250,
+    "beneficiariesHelped": 5000,
+    "projectsCompleted": 15,
+    "bloodUnitsCollected": 850,
+    "medicinesDistributed": 2500,
+    "clothingItemsDistributed": 3200,
+    "foodPackagesDistributed": 1800
+  }
+}
