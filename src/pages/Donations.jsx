@@ -27,22 +27,9 @@ const Donations = () => {
           <div className="card">
             <div className="p-6">
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-                <div className="flex items-center space-x-2">
-                  <Filter className="h-5 w-5 text-gray-400" />
-                  <span className="font-medium text-gray-700">View Options:</span>
-                </div>
+             
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <button
-                    onClick={() => setShowUserDonations(false)}
-                    className={`px-4 py-2 rounded-lg font-medium transition-colors duration-200 ${
-                      !showUserDonations
-                        ? 'bg-primary-600 text-white'
-                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-                    }`}
-                  >
-                    <Users className="h-4 w-4 inline mr-2" />
-                    All Community Donations
-                  </button>
+                 
                   {isAuthenticated && (
                     <button
                       onClick={() => setShowUserDonations(true)}
@@ -69,7 +56,7 @@ const Donations = () => {
           </div>
         )}
 
-        {/* User-specific message when viewing own donations */}
+        {/* viewing own donations */}
         {showUserDonations && isAuthenticated && (
           <div className="mb-8">
             <div className="card bg-gradient-to-r from-primary-50 to-charity-50">

@@ -171,54 +171,6 @@ const Donate = () => {
           </div>
         </div>
 
-        {/* FAQ Section */}
-        <div className="mt-16">
-          <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">
-            Frequently Asked Questions
-          </h3>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <div>
-                <h4 className="font-semibold text-gray-900 mb-2">
-                  Is my donation tax-deductible?
-                </h4>
-                <p className="text-gray-600">
-                  Yes, RBMI Charity is a registered non-profit organization. 
-                  You'll receive a tax-deductible receipt for your donation.
-                </p>
-              </div>
-              <div>
-                <h4 className="font-semibold text-gray-900 mb-2">
-                  How do I track my donation?
-                </h4>
-                <p className="text-gray-600">
-                  Once logged in, you can view all your donations in your profile 
-                  and receive regular updates on how they're being used.
-                </p>
-              </div>
-            </div>
-            <div className="space-y-6">
-              <div>
-                <h4 className="font-semibold text-gray-900 mb-2">
-                  Can I make anonymous donations?
-                </h4>
-                <p className="text-gray-600">
-                  Absolutely! You can choose to make your donation anonymous 
-                  when filling out the donation form.
-                </p>
-              </div>
-              <div>
-                <h4 className="font-semibold text-gray-900 mb-2">
-                  What happens to donated items?
-                </h4>
-                <p className="text-gray-600">
-                  All donated items are carefully sorted, checked for quality, 
-                  and distributed directly to families and medical facilities in need.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   )

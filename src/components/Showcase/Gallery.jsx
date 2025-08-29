@@ -78,16 +78,16 @@ const Gallery = () => {
 
   return (
     <div className="space-y-6">
-      <div className="text-center">
+      {/* <div className="text-center">
         <h2 className="text-3xl font-bold text-gray-900 mb-2">Our Work in Action</h2>
         <p className="text-gray-600 max-w-2xl mx-auto">
           Take a look at the impact of your donations through these photos 
           from our various projects and community outreach programs.
         </p>
-      </div>
+      </div> */}
 
       {/* Gallery Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      {/* <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {images.map((image, index) => (
           <div
             key={image.id}
@@ -110,7 +110,7 @@ const Gallery = () => {
             </div>
           </div>
         ))}
-      </div>
+      </div> */}
 
       {/* Modal */}
       {selectedImage && (
@@ -162,7 +162,7 @@ const Gallery = () => {
 
       {/* Call to Action */}
       <div className="card bg-gradient-to-r from-blue-50 to-purple-50">
-        <div className="p-8 text-center">
+        {/* <div className="p-8 text-center">
           <h3 className="text-2xl font-bold text-gray-900 mb-2">
             Be Part of Our Story
           </h3>
@@ -173,7 +173,7 @@ const Gallery = () => {
           <button className="btn-primary">
             Start Making a Difference
           </button>
-        </div>
+        </div> */}
       </div>
     </div>
   )

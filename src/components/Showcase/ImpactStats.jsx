@@ -163,7 +163,8 @@ const ImpactStats = () => {
         </div>
       </div>
     </div>
-  )
-}
+  
+      )
+    }
 
 export default ImpactStats

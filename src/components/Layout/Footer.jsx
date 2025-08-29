@@ -24,13 +24,13 @@ const Footer = () => {
               makes a difference in someone's life.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
+              <a href="https://www.facebook.com/RbmiGroupofInstitution/" className="text-gray-400 hover:text-white transition-colors duration-200">
                 <Facebook className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
+              <a href="https://x.com/RBMIGroup" className="text-gray-400 hover:text-white transition-colors duration-200">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">
+              <a href="https://www.instagram.com/rbmigroup/?hl=en" className="text-gray-400 hover:text-white transition-colors duration-200">
                 <Instagram className="h-5 w-5" />
               </a>
             </div>
@@ -69,17 +69,17 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Mail className="h-4 w-4 text-charity-500" />
-                <span className="text-gray-400">contact@rbmicharity.org</span>
+                <span className="text-gray-400">imssr1005@gmail.com</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-4 w-4 text-charity-500" />
-                <span className="text-gray-400">+91-9876543210</span>
+                <span className="text-gray-400">+91-7906622676</span>
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin className="h-4 w-4 text-charity-500 mt-0.5" />
                 <span className="text-gray-400">
-                  123 Charity Street,<br />
-                  Mumbai, Maharashtra 400001
+                   Bareilly - Badaun Rd, near ITBP, Turn, Bukhara, Bareilly, Uttar Pradesh 243001
+
                 </span>
               </div>
             </div>

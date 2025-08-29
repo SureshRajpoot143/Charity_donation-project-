@@ -23,6 +23,22 @@
       "phone": "+91-7518925362",
       "createdAt": "2025-08-27T14:33:15.549Z",
       "id": 3
+    },
+    {
+      "name": "m.ritika",
+      "email": "ritika@gmail.com",
+      "password": "1234Suresh@",
+      "phone": "9808470386",
+      "createdAt": "2025-08-28T06:04:18.329Z",
+      "id": 4
+    },
+    {
+      "name": "ssr",
+      "email": "ssrrajpoot@gmail.com",
+      "password": "1234@Sure",
+      "phone": "7906622676",
+      "createdAt": "2025-08-28T08:06:32.194Z",
+      "id": 5
     }
   ],
   "donations": [
@@ -86,6 +102,52 @@
         "foodType": "grains",
         "quantity": "25 kg"
       }
+    },
+    {
+      "type": "blood",
+      "amount": 1,
+      "description": "daghcvbsdfghj",
+      "isAnonymous": true,
+      "metadata": {
+        "bloodType": "B+"
+      },
+      "userId": 4,
+      "createdAt": "2025-08-28T06:04:27.417Z",
+      "id": 6
+    },
+    {
+      "type": "blood",
+      "amount": 1,
+      "description": "1qesyrhcgfjythjr ru",
+      "isAnonymous": true,
+      "metadata": {
+        "bloodType": "A-"
+      },
+      "userId": 4,
+      "createdAt": "2025-08-28T06:04:49.636Z",
+      "id": 7
+    },
+    {
+      "type": "money",
+      "amount": 100,
+      "description": "for donation",
+      "isAnonymous": false,
+      "metadata": {},
+      "userId": 5,
+      "createdAt": "2025-08-28T08:06:54.193Z",
+      "id": 8
+    },
+    {
+      "type": "blood",
+      "amount": 2,
+      "description": "qwsdfghasdf",
+      "isAnonymous": false,
+      "metadata": {
+        "bloodType": "B+"
+      },
+      "userId": 5,
+      "createdAt": "2025-08-29T04:20:56.934Z",
+      "id": 9
     }
   ],
   "stories": [
