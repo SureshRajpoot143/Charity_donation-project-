@@ -187,15 +187,8 @@ This is a demonstration application using JSON Server for the backend. In a prod
 - Input validation and sanitization
 - Rate limiting and security headers
 
-## License
 
-This project is created for educational and demonstration purposes. Please ensure you have proper licensing for any commercial use.
 
-## Support
-
-For questions or support, please contact:
-- Email: contact@rbmicharity.org
-- Phone: +91-9876543210
 
 ---
 
